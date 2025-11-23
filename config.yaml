@@ -1,0 +1,19 @@
+# basic settings
+data_dir : "/home/featurize/data"
+tokenizer : "Qwen/Qwen3-8B"
+vocabulary_size : 152000
+output_dir : "../results"
+
+# model settings
+max_seq_len : 1024
+latent_dim : 1536
+ffn_dim : 4096
+num_heads : 24
+num_layers : 16
+
+# training settings
+batch_size : 5
+num_epochs : 5
+lr : 0.0005
+accum_steps : 128
+save_steps : 10000
